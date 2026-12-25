@@ -25,3 +25,4 @@ I enjoy working with machine learning algorithms and turning data into something
 - Deep learning and data science with **TensorFlow** and **PyTorch**
 - **Rust**, through a hands-on project
 - Math and physics related projects
+- IoT and Robotics 
