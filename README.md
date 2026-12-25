@@ -20,6 +20,11 @@ I enjoy working with machine learning algorithms and turning data into something
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat)
 ![Colab](https://img.shields.io/badge/Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white)
 
+**Hardware**
+
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white)
+![Arduino Uno](https://img.shields.io/badge/Arduino_Uno-00878F?style=flat&logo=arduino&logoColor=white)
+
 ## Currently Exploring
 
 - Deep learning and data science with **TensorFlow** and **PyTorch**
