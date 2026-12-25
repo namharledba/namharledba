@@ -1,6 +1,6 @@
 **Machine Learning Enthusiast**
 
-I enjoy working with machine learning algorithms and turning data into something useful.
+I have a solid understanding of machine learning techniques and algorithms
 
 ## Tools
 **Languages**
@@ -26,9 +26,10 @@ I enjoy working with machine learning algorithms and turning data into something
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat&logo=espressif&logoColor=white)
 ![Arduino Uno](https://img.shields.io/badge/Arduino_Uno-00878F?style=flat&logo=arduino&logoColor=white)
 
-## Currently Exploring
+## Planning to Explore
 
-- Deep learning and data science with **TensorFlow** and **PyTorch**
+- Deep learning and with frameworks like **TensorFlow** and **PyTorch**
 - **Rust**, through a hands-on project
 - Math and physics related projects
 - IoT and Robotics 
+- Data Science 
