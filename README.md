@@ -28,7 +28,7 @@ I have a solid understanding of machine learning techniques and algorithms
 
 ## Planning to Explore
 
-- Deep learning and with frameworks like **TensorFlow** and **PyTorch**
+- Deep learning with frameworks like **TensorFlow** and **PyTorch**
 - **Rust**, through a hands-on project
 - Math and physics related projects
 - IoT and Robotics 
